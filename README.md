@@ -9,14 +9,14 @@
 
 ![Mark](https://img.shields.io/badge/Mark-a_placeholder-4444b0?style=flat-square)
 ![From Eric Osborne](https://img.shields.io/badge/From_Eric_Osborne-nothing-171642?style=flat-square)
-![Set aside](https://img.shields.io/badge/Set_aside-2026--12--23-322a94?style=flat-square)
+![Set up](https://img.shields.io/badge/Set_up-2026--12--23-322a94?style=flat-square)
 ![For](https://img.shields.io/badge/For-Eric_Osborne-64748b?style=flat-square)
 
 <img src="assets/icons/map-pin.svg" width="16" height="16" alt=""> **You are here:** Eric-Osborne › `brand-assets` · public · `main` is the working branch
 
 </div>
 
-**Set aside by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub).** Nothing here is agreed, and nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <https://ericsosborne.com/>.
+**Set up for Eric Osborne by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), before he was asked.** One word from him changes it, hands it over or closes it. Nothing here speaks for Eric Osborne, for any church or for any publisher. The place to go is <https://ericsosborne.com/>.
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
@@ -40,7 +40,7 @@ Osborne's.
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
 | [`logo/`](logo/) | the placeholder, in four files. No mark of Eric Osborne's |
-| `photos/`, `art/` | nothing. No photograph or likeness is used anywhere in this home |
+| `photos/`, `art/` | nothing. The one photograph this home uses is on the front page's book page, and is listed in that repository's `public/pictures/PROVENANCE.md` |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-pages.py`](scripts/draw-pages.py) | draws the pages and every banner, from six colors and one figure |
 

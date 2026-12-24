@@ -1,6 +1,6 @@
 # Trademarks
 
-*Written for this home by the friend who set it aside. Not legal advice, and not Eric Osborne's own statement.*
+*Written for this home by the friend who set it up. Not legal advice, and not Eric Osborne's own statement.*
 
 - **Eric Osborne** is Eric Osborne's own name. It is outside every license here, and it is used only to say whose site these
   pages point to: <https://ericsosborne.com/>.
