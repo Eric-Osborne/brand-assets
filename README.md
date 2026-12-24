@@ -1,9 +1,12 @@
 <!-- readme-standard: 2026-11-02 -->
+> [!IMPORTANT]
+> **Unofficial. This is not Eric Osborne's own account.** It was made by a friend, Christopher ([drasticstatic](https://github.com/drasticstatic) on GitHub), not by Eric Osborne. He has not been asked about it and has not agreed to anything. His own site is the real front door: **<https://ericsosborne.com/>**. One word from him changes this home, hands it over or closes it. More: [`UNOFFICIAL.md`](UNOFFICIAL.md).
+
 <div align="center">
 
 <img src="assets/banner.svg" width="100%" alt="brand-assets: an open book drawn in lines, twelve firm indigo lines on the left page and the same twelve dotted on the right. One line is bright: this repository.">
 
-# Eric-Osborne: brand-assets
+# The brand shelf of a home set up for Eric Osborne by a friend
 
 *A placeholder mark, and where every picture here came from.*
 
@@ -40,7 +43,7 @@ Osborne's.
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
 | [`logo/`](logo/) | the placeholder, in four files. No mark of Eric Osborne's |
-| `photos/`, `art/` | nothing. The one photograph this home uses is on the front page's book page, and is listed in that repository's `public/pictures/PROVENANCE.md` |
+| `photos/`, `art/` | nothing. No photograph of Eric Osborne is used anywhere in this home. His own pages have them |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-pages.py`](scripts/draw-pages.py) | draws the pages and every banner, from six colors and one figure |
 

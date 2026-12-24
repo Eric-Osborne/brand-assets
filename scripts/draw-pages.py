@@ -50,7 +50,7 @@ def tile():
             f'<rect width="120" height="120" rx="26" fill="{DEEP}"/>' + pages(60, 27, 13.2, 9, 32, 6.4, ON, reach=SHORT) + "</svg>\n")
 
 
-def banner(title, sub, alt, lit=0, light=False, kicker="Eric-Osborne"):
+def banner(title, sub, alt, lit=0, light=False, kicker="Eric-Osborne, a home set up by a friend"):
     g0, g1 = (TINT, "#ffffff") if light else (DEEP, "#090919")
     ink, soft, line = (DEEP, MID, PRIMARY) if light else (TINT, SOFT, ON)
     size = 46 if len(title) <= 24 else 38 if len(title) <= 32 else 30
@@ -87,7 +87,7 @@ if __name__ == "__main__":
         if name in a:
             i = a.index(name); v = a[i + 1]; del a[i:i + 2]; return v
         return default
-    lit, kick = int(opt("--lit", 0)), opt("--kicker", "Eric-Osborne")
+    lit, kick = int(opt("--lit", 0)), opt("--kicker", "Eric-Osborne, a home set up by a friend")
     light = "--light" in a
     a = [x for x in a if x != "--light"]
     if len(a) < 2 or a[0] not in ("mark", "tile", "banner"):
