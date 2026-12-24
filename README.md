@@ -39,7 +39,7 @@ Osborne's.
 | [`PROVENANCE.md`](PROVENANCE.md) | every picture, where it came from, and when |
 | [`BRAND-GUIDELINES.md`](BRAND-GUIDELINES.md) | what the placeholder is for, and how it leaves |
 | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE) | what the licenses cover, and what they leave out |
-| [`logo/`](logo/) | the placeholder, in four files. No mark of Eric Osborne's |
+| [`logo/`](logo/) | the placeholder, in four files, and in small sizes with a clear ground in [`logo/clear/`](logo/clear/). No mark of Eric Osborne's |
 | `photos/`, `art/` | nothing. The one photograph this home uses is on the front page's book page, and is listed in that repository's `public/pictures/PROVENANCE.md` |
 | `banner/`, `assets/` | banners and icons |
 | [`scripts/draw-pages.py`](scripts/draw-pages.py) | draws the pages and every banner, from six colors and one figure |
